@@ -106,7 +106,7 @@ export default function Home() {
       <section className="hero" aria-labelledby="page-title">
         <div className="hero-copy">
           <p className="eyebrow">Alternative service plan library</p>
-          <h1 id="page-title">Train movements for every disruption scenario.</h1>
+          <h1 id="page-title">Alternative service plan.</h1>
           <p className="hero-lead">
             Search the 23 Line 3 plans by station, failure, point, mission ID or
             service type. Movement details follow the Traffic Controller note
